@@ -1,4 +1,3 @@
-2026-11-25-serious-student.md
 --- 
 layout: post 
 title: Are You a Serious Student?
